@@ -1,0 +1,10 @@
+# Exemplo de pedido da mesa de prova (ARA 804)
+# Rode: ./bin/ara804 marca "Café Aurora" --cor '#C7512C' --folha folha.svg
+nome: Café Aurora
+cor: #C7512C
+harmonia: analoga
+
+# Outras ideias para carimbar:
+# ./bin/ara804 marca "Padaria do Zé" --cor '#1D6F5F' --harmonia triadica
+# ./bin/ara804 paleta '#33415C' complementar
+# ./bin/ara804 nomes 804 8
