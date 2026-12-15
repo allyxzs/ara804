@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" role="img">
+<title>Leque de paleta do Café Aurora (demo) com contraste WCAG</title>
+<rect width="820" height="460" fill="#c8a878"/>
+<rect x="14" y="14" width="792" height="432" fill="#d3b489" stroke="#8a6b42" stroke-width="2"/>
+<text x="40" y="58" font-family="Georgia, serif" font-size="27" fill="#3d2c17">Leque de tintas — Café Aurora</text>
+<text x="40" y="84" font-size="14" fill="#5a4326">base #C7512C (vermelho telha) · harmonia analoga · contraste WCAG sobre branco</text>
+<g transform="rotate(-52 410 420)">
+<rect x="362" y="128" width="96" height="292" rx="10" fill="#C7512C" stroke="#3d2c17" stroke-width="1.5"/>
+<rect x="362" y="128" width="96" height="86" rx="10" fill="#f7f0df"/>
+<text x="410" y="156" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#3d2c17">Base</text>
+<text x="410" y="176" text-anchor="middle" font-family="monospace" font-size="12" fill="#3d2c17">#C7512C</text>
+<text x="410" y="196" text-anchor="middle" font-size="11.5" fill="#5a4326">4.52 · AA</text>
+</g>
+<g transform="rotate(-26 410 420)">
+<rect x="362" y="128" width="96" height="292" rx="10" fill="#C72C55" stroke="#3d2c17" stroke-width="1.5"/>
+<rect x="362" y="128" width="96" height="86" rx="10" fill="#f7f0df"/>
+<text x="410" y="156" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#3d2c17">Vizinha fria</text>
+<text x="410" y="176" text-anchor="middle" font-family="monospace" font-size="12" fill="#3d2c17">#C72C55</text>
+<text x="410" y="196" text-anchor="middle" font-size="11.5" fill="#5a4326">5.36 · AA</text>
+</g>
+<g transform="rotate(0 410 420)">
+<rect x="362" y="128" width="96" height="292" rx="10" fill="#C79E2C" stroke="#3d2c17" stroke-width="1.5"/>
+<rect x="362" y="128" width="96" height="86" rx="10" fill="#f7f0df"/>
+<text x="410" y="156" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#3d2c17">Vizinha quente</text>
+<text x="410" y="176" text-anchor="middle" font-family="monospace" font-size="12" fill="#3d2c17">#C79E2C</text>
+<text x="410" y="196" text-anchor="middle" font-size="11.5" fill="#5a4326">2.51 · insuficiente</text>
+</g>
+<g transform="rotate(26 410 420)">
+<rect x="362" y="128" width="96" height="292" rx="10" fill="#F2EAE8" stroke="#3d2c17" stroke-width="1.5"/>
+<rect x="362" y="128" width="96" height="86" rx="10" fill="#f7f0df"/>
+<text x="410" y="156" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#3d2c17">Papel</text>
+<text x="410" y="176" text-anchor="middle" font-family="monospace" font-size="12" fill="#3d2c17">#F2EAE8</text>
+<text x="410" y="196" text-anchor="middle" font-size="11.5" fill="#5a4326">1.19 · insuficiente</text>
+</g>
+<g transform="rotate(52 410 420)">
+<rect x="362" y="128" width="96" height="292" rx="10" fill="#431B0F" stroke="#3d2c17" stroke-width="1.5"/>
+<rect x="362" y="128" width="96" height="86" rx="10" fill="#f7f0df"/>
+<text x="410" y="156" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#3d2c17">Tinta</text>
+<text x="410" y="176" text-anchor="middle" font-family="monospace" font-size="12" fill="#3d2c17">#431B0F</text>
+<text x="410" y="196" text-anchor="middle" font-size="11.5" fill="#5a4326">14.98 · AAA</text>
+</g>
+<circle cx="410" cy="420" r="17" fill="#8a6b42" stroke="#3d2c17" stroke-width="2"/><circle cx="410" cy="420" r="6" fill="#3d2c17"/>
+<text x="40" y="432" font-size="12" fill="#5a4326">ARA 804 · Design de Marcas — gráfico gerado pelo próprio código (comando grafico).</text>
+</svg>
